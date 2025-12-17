@@ -1,177 +1,204 @@
 {
-    "customer": {
-        "ucn_id": "UCN-1000",
-        "ucn": "001018471",
-        "name": "Banner Health",
-        "type": "Parent",
-        "children": [
-            {"ucn_id": "UCN-5001", "ucn": "00001116", "name": "BANNER UNIVERSITY MEDICAL CENTER PHOENIX", "type": "Individual"},
-            {"ucn_id": "UCN-5002", "ucn": "00018056", "name": "BANNER GOOD SAMARITAN MEDICAL CENTER", "type": "Ship-To"},
-            {"ucn_id": "UCN-5003", "ucn": "00043345", "name": "BANNER GOOD SAMARITAN MEDICAL CENTER", "type": "Ship-to"},
-            {"ucn_id": "UCN-5004", "ucn": "00063111", "name": "BANNER GOOD SAMARITAN MEDICAL CENTER", "type": "Ship-to"}
-        ],
-        "agreements": {
-            "master_agreements": [
-                {
-                    "agreement_id": "MA-1001",
-                    "record_no": "001018471~00073572.001",
-                    "filename": "896307.PDF",
-                    "content_id": "HPEST000935",
-                    "container_id": "001018471~00073572",
-                    "title": "Contract - Master IDN Consignment Agreement MC687",
-                    "introduction_text": "This consignment agreement (MC687) is by and between Johnson & Johnson Health Care Systems Inc., a New Jersey corporation, (the Company) and BANNER HEALTH, AN ARIZONA NONPROFIT CORPORATION, ON BEHALF OF ITSELF AND AS AGENT FOR ITS CONSOLIDATED AFFILIATES (the \"Customer\").",
-                    "metadata": {
-                        "start_date": "4/1/2020 0:00",
-                        "end_date": "3/31/2030 0:00",
-                        "effective_date": "2007-01-01",
-                        "business_unit": "HCS  Health Care Systems Inc.",
-                        "product_lines": ["CNV", "Cerenovus Products", "Mentor Breast Products", "Joint Reconstruction Products", "Spine Products", "CMF", "Craniomaxillofacial Products", "Trauma Products", "Mitek Sports Medicine", "Power Tools Products", "AMO", "J&J Vision Products", "Intraocular Lens"],
-                        "eligible_participants": ["00001116 BANNER UNIVERSITY MEDICAL CENTER PHOENIX", "00003760 BANNER DESERT MEDICAL CENTER"]
-                    },
-                    "clauses": [
-                        {
-                            "clause_id": "CL-Term-001",
-                            "title": "Term and Termination",
-                            "versions": [
-                                {
-                                    "version_id": "CL-Term-001",
-                                    "created_by": "MA-1001",
-                                    "change_type": "original",
-                                    "clause_text": "[the End Date may not be more than five years from the Effective Date]. Either party may terminate this agreement upon 30 days’ prior written notice to the other."
-                                },
-                                {
-                                    "version_id": "CL-Term-002",
-                                    "created_by": "AM-2001",
-                                    "effective_date": "11-17-2025",
-                                    "change_type": "replace",
-                                    "clause_text": "The End Date of the Agreement of March 31, 2025 is deleted and replaced with March 31, 2030"
-                                }
-                            ],
-                            "current_version_id": "CL-Term-002"
-                        },
-                        {
-                            "clause_id": "CL-Notice-001",
-                            "title": "Notices",
-                            "versions": [
-                                {
-                                    "version_id": "CL-Notice-001",
-                                    "created_by": "MA-1001",
-                                    "change_type": "original",
-                                    "clause_text": "All notices under this Agreement shall be in writing and sent to the addresses specified herein."
-                                },
-                                {
-                                    "version_id": "CL-Notice-002",
-                                    "created_by": "NT-2001",
-                                    "effective_date": "2009-06-01",
-                                    "change_type": "replace",
-                                    "clause_text": "All notices under this Agreement shall be in writing and sent to the updated addresses specified herein. Deleted in its Entirety: If to the Company: Johnson & Johnson Health Care Systems Inc. 425 Hoes Lane Piscataway, New Jersey 08855-6800 Attention: Contract Manager, Enterprise Contracting Replaced With: If to the Company: Johnson & Johnson Health Care Systems Inc. Attention: Contract Manager, Enterprise Contracting Email: jjhcs_enterprisecontracting@its.jnj.com"
-                                }
-                            ],
-                            "current_version_id": "CL-Notice-002"
-                        }
-                    ],
-                    "amendments": [
-                        {
-                            "amendment_id": "AM-2001",
-                            "parent_id": "MA-1001",
-                            "record_no": "001018471~00073572.003",
-                            "filename": "1072382.PDF",
-                            "container_id": "001018471~00073572",
-                            "effective_date": "2009-06-01",
-                            "introduction_text": "The Master IDN Consignment Agreement (MC687) between Johnson & Johnson Health Care Systems Inc. (the “Company”) and Banner Health (the “Customer”) effective as of April 1, 2020, as amended, supplemented or modified from time to time (the “Agreement”), is hereby amended as provided below. All capitalized terms used but not defined in this amendment have the meaning given those terms in the Agreement.",
-                            "changes": [
-                                {
-                                    "clause_id": "CL-Term-001",
-                                    "change_type": "replace",
-                                    "old_version": "CL-Term-001",
-                                    "new_version": "CL-Term-002"
-                                }
-                            ]
-                        }
-                    ],
-                    "notices": [
-                        {
-                            "notice_id": "NT-2001",
-                            "parent_id": "MA-1001",
-                            "record_no": "001018471~00073572.002",
-                            "filename": "1017642.PDF",
-                            "container_id": "001018471~00073572",
-                            "effective_date": "2009-06-01",
-                            "introduction_text": "The reference above is made to the Master IDN Consignment Agreement (MC687) between Johnson & Johnson Health Care Systems Inc. (“Company”) and Banner Health (“Customer”) dated 4/1/2020 (the “Agreement”). All defined terms used, but not defined herein have the meaning given to those terms in the Agreement.",
-                            "changes": [
-                                {
-                                    "clause_id": "CL-Notice-001",
-                                    "change_type": "replace",
-                                    "old_version": "CL-Notice-001",
-                                    "new_version": "CL-Notice-002"
-                                }
-                            ]
-                        }
-                    ],
-                    "product_agreements": ["PA-5001", "PA-7001"]
-                }
+    "customers": [
+            {
+            "ucn_id": "UCN-1000",
+            "ucn": "001018471",
+            "name": "Banner Health",
+            "type": "Parent",
+            "children": [
+                {"ucn_id": "UCN-5001", "ucn": "00001116", "name": "BANNER UNIVERSITY MEDICAL CENTER PHOENIX", "type": "Individual"},
+                {"ucn_id": "UCN-5002", "ucn": "00018056", "name": "BANNER GOOD SAMARITAN MEDICAL CENTER", "type": "Ship-To"},
+                {"ucn_id": "UCN-5003", "ucn": "00043345", "name": "BANNER GOOD SAMARITAN MEDICAL CENTER", "type": "Ship-to"},
+                {"ucn_id": "UCN-5004", "ucn": "00063111", "name": "BANNER GOOD SAMARITAN MEDICAL CENTER", "type": "Ship-to"}
             ],
-            "product_agreements": [
-                {
-                    "agreement_id": "PA-5001",
-                    "title": "DEPUY SYNTHES MITEK SPORTS MEDICINE",
-                    "type": "Product Agreement",
-                    "record_no": "001018471~00073573.028",
-                    "filename": "961848.PDF",
-                    "container_id": "001018471~00073573",
-                    "master_relationships": ["MA-1001", "MA-2000"],
-                    "introduction_text": "This PRODUCT AGREEMENT (“PA”) is between Johnson & Johnson Health Care Systems Inc., a New Jersey corporation (the “Company”), and Banner Health, an Arizona nonprofit corporation, on behalf of itself an as agent for its consolidated affiliates (the “Customer”)",
-                    "metadata": {
-                        "start_date": "11/1/2021 0:00",
-                        "end_date": "10/31/2026 23:59",
-                        "effective_date": "11/1/2021 0:00",
-                        "business_unit": "DPM DePuy Synthes Mitek",
-                        "product_lines": ["MedSurg Individual Component Pricing No Compliance"],
-                        "eligible_participants": []
-                    },
-                    "clauses": [
-                        {
-                            "clause_id": "CL-ProdPricing-5001",
-                            "title": "Product Pricing",
-                            "versions": [
-                                {
-                                    "version_id": "CL-ProdPricing-5001-V1",
-                                    "created_by": "PA-5001",
-                                    "change_type": "original",
-                                    "clause_text": "NeuWave product pricing shall follow the tiered structure."
-                                },
-                                {
-                                    "version_id": "CL-ProdPricing-5001-V2",
-                                    "created_by": "AM-5001-047",
-                                    "effective_date": "11-17-2025",
-                                    "change_type": "amend",
-                                    "clause_text": "NeuWave pricing is updated to include rebate tiers."
-                                }
-                            ],
-                            "current_version_id": "CL-ProdPricing-5001-V2"
-                        }
-                    ],
-                    "amendments": [
-                        {
-                            "amendment_id": "AM-5001-047",
-                            "parent_id": "MA-2000",
-                            "effective_date": "3/3/2023 0:00",
-                            "record_no": "001018471~00073573.048",
-                            "filename": "1013935.PDF",
-                            "container_id": "001018471~00073573",
-                            "introduction_text": "This Amendment No. 47 (the “Amendment”) to the Product Agreement (the “Agreement”) is made and entered into as of August 1, 2009 by and between Johnson & Johnson Health Care Systems Inc., a New Jersey corporation (the “Company”), and Banner Health, an Arizona nonprofit corporation, on behalf of itself and as agent for its consolidated affiliates (the “Customer”).",
-                            "changes": [
-                                {
-                                    "clause_id": "CL-ProdPricing-5001",
-                                    "change_type": "amend",
-                                    "old_version": "CL-ProdPricing-5001-V1",
-                                    "new_version": "CL-ProdPricing-5001-V2"
-                                }
-                            ]
-                        }
-                    ]
-                }
-            ]
+            "agreements": {
+                "master_agreements": [
+                    {
+                        "agreement_id": "MA-1001",
+                        "record_no": "001018471~00073572.001",
+                        "filename": "896307.PDF",
+                        "content_id": "HPEST000935",
+                        "container_id": "001018471~00073572",
+                        "template_relationships": "TPL-JR-1001",
+                        "title": "Contract - Master IDN Consignment Agreement MC687",
+                        "introduction_text": "This consignment agreement (MC687) is by and between Johnson & Johnson Health Care Systems Inc., a New Jersey corporation, (the Company) and BANNER HEALTH, AN ARIZONA NONPROFIT CORPORATION, ON BEHALF OF ITSELF AND AS AGENT FOR ITS CONSOLIDATED AFFILIATES (the \"Customer\").",
+                        "metadata": {
+                            "start_date": "4/1/2020 0:00",
+                            "end_date": "3/31/2030 0:00",
+                            "effective_date": "2007-01-01",
+                            "business_unit": "HCS  Health Care Systems Inc.",
+                            "product_lines": ["CNV", "Cerenovus Products", "Mentor Breast Products", "Joint Reconstruction Products", "Spine Products", "CMF", "Craniomaxillofacial Products", "Trauma Products", "Mitek Sports Medicine", "Power Tools Products", "AMO", "J&J Vision Products", "Intraocular Lens"],
+                            "eligible_participants": ["00001116 BANNER UNIVERSITY MEDICAL CENTER PHOENIX", "00003760 BANNER DESERT MEDICAL CENTER"]
+                        },
+                        "clauses": [
+                            {
+                                "clause_id": "CL-Term-001",
+                                "title": "Term and Termination",
+                                "versions": [
+                                    {
+                                        "version_id": "CL-Term-001",
+                                        "created_by": "MA-1001",
+                                        "change_type": "original",
+                                        "clause_text": "[the End Date may not be more than five years from the Effective Date]. Either party may terminate this agreement upon 30 days’ prior written notice to the other."
+                                    },
+                                    {
+                                        "version_id": "CL-Term-002",
+                                        "created_by": "AM-2001",
+                                        "effective_date": "11-17-2025",
+                                        "change_type": "replace",
+                                        "clause_text": "The End Date of the Agreement of March 31, 2025 is deleted and replaced with March 31, 2030"
+                                    }
+                                ],
+                                "current_version_id": "CL-Term-002"
+                            },
+                            {
+                                "clause_id": "CL-Notice-001",
+                                "title": "Notices",
+                                "versions": [
+                                    {
+                                        "version_id": "CL-Notice-001",
+                                        "created_by": "MA-1001",
+                                        "change_type": "original",
+                                        "clause_text": "All notices under this Agreement shall be in writing and sent to the addresses specified herein."
+                                    },
+                                    {
+                                        "version_id": "CL-Notice-002",
+                                        "created_by": "NT-2001",
+                                        "effective_date": "2009-06-01",
+                                        "change_type": "replace",
+                                        "clause_text": "All notices under this Agreement shall be in writing and sent to the updated addresses specified herein. Deleted in its Entirety: If to the Company: Johnson & Johnson Health Care Systems Inc. 425 Hoes Lane Piscataway, New Jersey 08855-6800 Attention: Contract Manager, Enterprise Contracting Replaced With: If to the Company: Johnson & Johnson Health Care Systems Inc. Attention: Contract Manager, Enterprise Contracting Email: jjhcs_enterprisecontracting@its.jnj.com"
+                                    }
+                                ],
+                                "current_version_id": "CL-Notice-002"
+                            }
+                        ],
+                        "amendments": [
+                            {
+                                "amendment_id": "AM-2001",
+                                "parent_id": "MA-1001",
+                                "record_no": "001018471~00073572.003",
+                                "filename": "1072382.PDF",
+                                "container_id": "001018471~00073572",
+                                "effective_date": "2009-06-01",
+                                "introduction_text": "The Master IDN Consignment Agreement (MC687) between Johnson & Johnson Health Care Systems Inc. (the “Company”) and Banner Health (the “Customer”) effective as of April 1, 2020, as amended, supplemented or modified from time to time (the “Agreement”), is hereby amended as provided below. All capitalized terms used but not defined in this amendment have the meaning given those terms in the Agreement.",
+                                "changes": [
+                                    {
+                                        "clause_id": "CL-Term-001",
+                                        "change_type": "replace",
+                                        "old_version": "CL-Term-001",
+                                        "new_version": "CL-Term-002"
+                                    }
+                                ]
+                            }
+                        ],
+                        "notices": [
+                            {
+                                "notice_id": "NT-2001",
+                                "parent_id": "MA-1001",
+                                "record_no": "001018471~00073572.002",
+                                "filename": "1017642.PDF",
+                                "container_id": "001018471~00073572",
+                                "effective_date": "2009-06-01",
+                                "introduction_text": "The reference above is made to the Master IDN Consignment Agreement (MC687) between Johnson & Johnson Health Care Systems Inc. (“Company”) and Banner Health (“Customer”) dated 4/1/2020 (the “Agreement”). All defined terms used, but not defined herein have the meaning given to those terms in the Agreement.",
+                                "changes": [
+                                    {
+                                        "clause_id": "CL-Notice-001",
+                                        "change_type": "replace",
+                                        "old_version": "CL-Notice-001",
+                                        "new_version": "CL-Notice-002"
+                                    }
+                                ]
+                            }
+                        ],
+                        "product_agreements": ["PA-5001", "PA-7001"]
+                    }
+                ],
+                "product_agreements": [
+                    {
+                        "agreement_id": "PA-5001",
+                        "title": "DEPUY SYNTHES MITEK SPORTS MEDICINE",
+                        "type": "Product Agreement",
+                        "record_no": "001018471~00073573.028",
+                        "filename": "961848.PDF",
+                        "container_id": "001018471~00073573",
+                        "template_relationships": "",
+                        "master_relationships": ["MA-1001", "MA-2000"],
+                        "introduction_text": "This PRODUCT AGREEMENT (“PA”) is between Johnson & Johnson Health Care Systems Inc., a New Jersey corporation (the “Company”), and Banner Health, an Arizona nonprofit corporation, on behalf of itself an as agent for its consolidated affiliates (the “Customer”)",
+                        "metadata": {
+                            "start_date": "11/1/2021 0:00",
+                            "end_date": "10/31/2026 23:59",
+                            "effective_date": "11/1/2021 0:00",
+                            "business_unit": "DPM DePuy Synthes Mitek",
+                            "product_lines": ["MedSurg Individual Component Pricing No Compliance"],
+                            "eligible_participants": []
+                        },
+                        "clauses": [
+                            {
+                                "clause_id": "CL-ProdPricing-5001",
+                                "title": "Product Pricing",
+                                "versions": [
+                                    {
+                                        "version_id": "CL-ProdPricing-5001",
+                                        "created_by": "PA-5001",
+                                        "change_type": "original",
+                                        "clause_text": "NeuWave product pricing shall follow the tiered structure."
+                                    },
+                                    {
+                                        "version_id": "CL-ProdPricing-5002",
+                                        "created_by": "AM-5001-047",
+                                        "effective_date": "11-17-2025",
+                                        "change_type": "amend",
+                                        "clause_text": "NeuWave pricing is updated to include rebate tiers."
+                                    }
+                                ],
+                                "current_version_id": "CL-ProdPricing-5002"
+                            }
+                        ],
+                        "amendments": [
+                            {
+                                "amendment_id": "AM-5001-047",
+                                "parent_id": "MA-2000",
+                                "effective_date": "3/3/2023 0:00",
+                                "record_no": "001018471~00073573.048",
+                                "filename": "1013935.PDF",
+                                "container_id": "001018471~00073573",
+                                "introduction_text": "This Amendment No. 47 (the “Amendment”) to the Product Agreement (the “Agreement”) is made and entered into as of August 1, 2009 by and between Johnson & Johnson Health Care Systems Inc., a New Jersey corporation (the “Company”), and Banner Health, an Arizona nonprofit corporation, on behalf of itself and as agent for its consolidated affiliates (the “Customer”).",
+                                "changes": [
+                                    {
+                                        "clause_id": "CL-ProdPricing-5001",
+                                        "change_type": "amend",
+                                        "old_version": "CL-ProdPricing-5001",
+                                        "new_version": "CL-ProdPricing-5002"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
         }
+    ],
+    "templates": [
+    {
+      "template_id": "TPL-JR-1001",
+      "name": "DePuy Joint Reconstruction",
+      "type": "Template",
+      "clauses": [
+        {
+          "clause_id": "CL-Termination-JR",
+          "title": "Termination",
+          "versions": [
+            {
+              "version_id": "CL-Termination-JR-1001",
+              "created_by": "TPL-JR-1001",
+              "change_type": "original",
+              "clause_text": "The Effective Date and the End Date will be determined by the Company based upon price loading requirements. The Company will complete this section upon final execution of this agreement. This General Provisions Article, along with any accrued rights and responsibilities, will survive termination or expiration of this agreement. In addition, either party may terminate this agreement at any time by giving 30 days' advanced notice to the other party",
+              "references": "DP_IDN Independent Agreement 5-31-24 - JOINT RECONSTRUCTION.pdf"
+            }
+          ],
+          "current_version_id": "CL-Termination-JR-1001"
+        }
+      ]
     }
+  ]
 }
