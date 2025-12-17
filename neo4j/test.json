@@ -1,0 +1,563 @@
+{
+  "customer": {
+    "ucn_id": "UCN-1000",
+    "name": "Banner Health",
+    "type": "Parent",
+    "children": [
+      {"ucn_id": "UCN-1001", "name": "Banner University Hospital", "type": "Ship-To"},
+      {"ucn_id": "UCN-1002", "name": "Banner Clinic East", "type": "Individual"},
+      {"ucn_id": "UCN-2000", "name": "University of California", "type": "Parent"},
+      {"ucn_id": "UCN-3000", "name": "Baptist South Florida", "type": "Parent"}
+    ]
+  },
+  "templates": [
+    {
+      "template_id": "TPL-JR-001",
+      "name": "DePuy Joint Reconstruction",
+      "type": "Template",
+      "clauses": [
+        {
+          "clause_id": "CL-Termination-JR",
+          "title": "Termination",
+          "versions": [
+            {
+              "version_id": "CL-Termination-JR-V1",
+              "created_by": "TPL-JR-001",
+              "change_type": "original",
+              "effective_date": "2020-01-01",
+              "clause_text": "Either party may terminate with 90 days’ written notice.",
+              "references": ["523679.pdf", "523670.pdf"]
+            }
+          ],
+          "current_version_id": "CL-Termination-JR-V1"
+        }
+      ]
+    }
+  ],
+  "agreements": {
+    "master_agreements": [
+      {
+        "agreement_id": "MA-1001",
+        "container_id": "000016300~00005019",
+        "ucn_id": "UCN-1000",
+        "title": "Master Agreement between J&J and Banner (2007)",
+        "type": "Master Agreement",
+        "introduction_text": "This Master Agreement establishes commercial terms between J&J and Banner Health, effective January 1, 2007.",
+        "metadata": {
+          "start_date": "2007-01-01",
+          "end_date": "2010-03-31",
+          "effective_date": "2007-01-01",
+          "business_unit": "Ethicon",
+          "product_lines": ["Suture", "Endo", "Trocar"]
+        },
+        "clauses": [
+          {
+            "clause_id": "CL-Pricing-001",
+            "title": "Pricing",
+            "versions": [
+              {
+                "version_id": "CL-Pricing-001-V1",
+                "created_by": "MA-1001",
+                "change_type": "original",
+                "effective_date": "2007-01-01",
+                "clause_text": "The pricing terms for the covered products shall remain fixed for the contract period."
+              },
+              {
+                "version_id": "CL-Pricing-001-V2",
+                "created_by": "AM-2001",
+                "effective_date": "2009-06-01",
+                "change_type": "replace",
+                "clause_text": "Pricing terms have been updated to reflect revised discount tiers."
+              }
+            ],
+            "current_version_id": "CL-Pricing-001-V2"
+          },
+          {
+            "clause_id": "CL-Term-001",
+            "title": "Term",
+            "versions": [
+              {
+                "version_id": "CL-Term-001-V1",
+                "created_by": "MA-1001",
+                "change_type": "original",
+                "effective_date": "2007-01-01",
+                "clause_text": "The Agreement shall remain effective until March 31, 2010 unless terminated earlier."
+              },
+              {
+                "version_id": "CL-Term-001-V2",
+                "created_by": "AM-2002",
+                "effective_date": "2009-07-01",
+                "change_type": "amend",
+                "clause_text": "The Agreement term is extended to June 30, 2010."
+              }
+            ],
+            "current_version_id": "CL-Term-001-V2"
+          }
+        ],
+        "amendments": [
+          {
+            "amendment_id": "AM-2001",
+            "parent_id": "MA-1001",
+            "container_id": "000016300~00005019",
+            "effective_date": "2009-06-01",
+            "introduction_text": "This amendment updates the pricing clause for revised discount tiers.",
+            "changes": [
+              {
+                "clause_id": "CL-Pricing-001",
+                "change_type": "replace",
+                "old_version": "CL-Pricing-001-V1",
+                "new_version": "CL-Pricing-001-V2"
+              }
+            ]
+          },
+          {
+            "amendment_id": "AM-2002",
+            "parent_id": "MA-1001",
+            "effective_date": "2009-07-01",
+            "introduction_text": "This amendment extends the term of the agreement.",
+            "changes": [
+              {
+                "clause_id": "CL-Term-001",
+                "change_type": "amend",
+                "old_version": "CL-Term-001-V1",
+                "new_version": "CL-Term-001-V2"
+              }
+            ]
+          }
+        ],
+        "product_agreements": ["PA-5001"]
+      },
+      {
+        "agreement_id": "MA-2000",
+        "container_id": "001018471~00073573",
+        "ucn_id": "UCN-1000",
+        "title": "Master Agreement with CSC Services (2010)",
+        "type": "Master Agreement",
+        "introduction_text": "This Master Agreement supersedes previous agreements and introduces CSC service provisions.",
+        "metadata": {
+          "start_date": "2010-04-01",
+          "end_date": "2013-04-01",
+          "effective_date": "2010-04-01",
+          "business_unit": "Ethicon",
+          "product_lines": ["Suture", "Endo"]
+        },
+        "clauses": [
+          {
+            "clause_id": "CL-Service-2000",
+            "title": "CSC Services",
+            "versions": [
+              {
+                "version_id": "CL-Service-2000-V1",
+                "created_by": "MA-2000",
+                "change_type": "original",
+                "effective_date": "2010-04-01",
+                "clause_text": "CSC services shall be provided for all covered facilities."
+              }
+            ],
+            "current_version_id": "CL-Service-2000-V1"
+          },
+          {
+            "clause_id": "CL-PriceIncrease-2000",
+            "title": "Price Increase",
+            "versions": [
+              {
+                "version_id": "CL-PriceIncrease-2000-V1",
+                "created_by": "MA-2000",
+                "change_type": "original",
+                "effective_date": "2010-04-01",
+                "clause_text": "Supplier may implement price increases annually subject to 60 days’ notice."
+               
+              }
+            ],
+            "current_version_id": "CL-PriceIncrease-2000-V1"
+          },
+          {
+            "clause_id": "CL-RejectedProducts-2000",
+            "title": "Rejected Products & Returns",
+            "versions": [
+              {
+                "version_id": "CL-RejectedProducts-2000-V1",
+                "created_by": "MA-2000",
+                "change_type": "original",
+                "effective_date": "2010-04-01",
+                "clause_text": "Supplier agrees to cover certain expenses related to rejected products beyond the standard return policy."
+                
+              }
+            ],
+            "current_version_id": "CL-RejectedProducts-2000-V1"
+          }
+        ],
+        "product_agreements": ["PA-5001"]
+      }
+    ],
+    "product_agreements": [
+      {
+        "agreement_id": "PA-5001",
+        "title": "NeuWave Product Agreement",
+        "type": "Product Agreement",
+        "container_id": "000016300~00005019",
+        "ucn_id": "UCN-1000",
+        "master_relationships": ["MA-1001", "MA-2000"],
+        "introduction_text": "This Product Agreement covers NeuWave devices under the applicable master agreements.",
+        "metadata": {
+          "start_date": "2009-01-01",
+          "end_date": "2011-06-30",
+          "effective_date": "2009-01-01",
+          "product_lines": ["NeuWave"]
+        },
+        "clauses": [
+          {
+            "clause_id": "CL-ProdPricing-5001",
+            "title": "Product Pricing",
+            "versions": [
+              {
+                "version_id": "CL-ProdPricing-5001-V1",
+                "created_by": "PA-5001",
+                "change_type": "original",
+                "effective_date": "2009-01-01",
+                "clause_text": "NeuWave product pricing shall follow the tiered structure."
+              },
+              {
+                "version_id": "CL-ProdPricing-5001-V2",
+                "created_by": "AM-5001-047",
+                "effective_date": "2009-08-01",
+                "change_type": "amend",
+                "clause_text": "NeuWave pricing is updated to include rebate tiers."
+              }
+            ],
+            "current_version_id": "CL-ProdPricing-5001-V2"
+          }
+        ],
+        "amendments": [
+          {
+            "amendment_id": "AM-5001-047",
+            "parent_id": "MA-2000",
+            "effective_date": "2009-08-01",
+            "changes": [
+              {
+                "clause_id": "CL-ProdPricing-5001",
+                "change_type": "amend",
+                "old_version": "CL-ProdPricing-5001-V1",
+                "new_version": "CL-ProdPricing-5001-V2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "agreement_id": "PA-7001",
+        "title": "Energy Devices Product Agreement",
+        "type": "Product Agreement",
+        "container_id": "001018471~00073573",
+        "ucn_id": "UCN-1001",
+        "master_relationships": ["MA-2000"],
+        "introduction_text": "This Product Agreement covers energy devices for Banner University Hospital.",
+        "metadata": {
+          "start_date": "2011-05-01",
+          "end_date": "2014-05-01",
+          "effective_date": "2011-05-01",
+          "product_lines": ["Energy"]
+        },
+        "clauses": [
+          {
+            "clause_id": "CL-Energy-7001",
+            "title": "Energy Device Pricing",
+            "versions": [
+              {
+                "version_id": "CL-Energy-7001-V1",
+                "created_by": "PA-7001",
+                "change_type": "original",
+                "effective_date": "2011-05-01",
+                "clause_text": "Energy device pricing shall follow standard CSC pricing."
+              }
+            ],
+            "current_version_id": "CL-Energy-7001-V1"
+          }
+        ],
+        "amendments": []
+      },
+
+      
+      {
+        "agreement_id": "PA-JR-Banner-SS",
+        "title": "JR Product Agreement - Banner (Single Site)",
+        "type": "Product Agreement",
+        "container_id": "JR-BNR-SS-001",
+        "ucn_id": "UCN-1000",
+        "template_relationships": ["TPL-JR-001"],
+        "metadata": {
+          "start_date": "2025-06-01",
+          "end_date": "2026-01-05",
+          "effective_date": "2025-06-01",
+          "site_type": "Single Site",
+          "product_lines": ["Joint Reconstruction"]
+        },
+        "clauses": [
+          {
+            "clause_id": "CL-Termination-JR-BNR",
+            "title": "Termination",
+            "versions": [
+              {
+                "version_id": "CL-Termination-JR-BNR-V1",
+                "created_by": "PA-JR-Banner-SS",
+                "change_type": "original",
+                "effective_date": "2025-06-01",
+                "clause_text": "Supplier may terminate only with 120 days’ written notice.",
+                "references": ["523679.pdf"]
+              }
+            ],
+            "current_version_id": "CL-Termination-JR-BNR-V1"
+          },
+          {
+            "clause_id": "CL-Dispute-BNR",
+            "title": "Dispute Resolution",
+            "versions": [
+              {
+                "version_id": "CL-Dispute-BNR-V1",
+                "created_by": "PA-JR-Banner-SS",
+                "change_type": "original",
+                "effective_date": "2025-06-01",
+                "clause_text": "Disputes shall be resolved in federal courts."
+               
+              }
+            ],
+            "current_version_id": "CL-Dispute-BNR-V1"
+          }
+        ],
+        "amendments": [
+          {
+            "amendment_id": "AM-JR-BNR-EXT-2024",
+            "effective_date": "2024-10-15",
+            "introduction_text": "(Synthetic demo) Amendment extending term.",
+            "changes": [
+              {
+                "clause_id": "CL-Termination-JR-BNR",
+                "change_type": "amend",
+                "old_version": "CL-Termination-JR-BNR-V1",
+                "new_version": "CL-Termination-JR-BNR-V1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "agreement_id": "PA-JR-UC-SS",
+        "title": "JR Product Agreement - University of California (Single Site)",
+        "type": "Product Agreement",
+        "container_id": "JR-UC-SS-001",
+        "ucn_id": "UCN-2000",
+        "template_relationships": ["TPL-JR-001"],
+        "metadata": {
+          "start_date": "2025-03-01",
+          "end_date": "2026-02-15",
+          "effective_date": "2025-03-01",
+          "site_type": "Single Site",
+          "product_lines": ["Joint Reconstruction"]
+        },
+        "clauses": [
+          {
+            "clause_id": "CL-Termination-JR-UC",
+            "title": "Termination",
+            "versions": [
+              {
+                "version_id": "CL-Termination-JR-UC-V1",
+                "created_by": "PA-JR-UC-SS",
+                "change_type": "original",
+                "effective_date": "2025-03-01",
+                "clause_text": "Supplier may terminate only with 120 days’ written notice.",
+                "references": ["523670.pdf"]
+              }
+            ],
+            "current_version_id": "CL-Termination-JR-UC-V1"
+          },
+          {
+            "clause_id": "CL-Audit-UC",
+            "title": "Audit",
+            "versions": [
+              {
+                "version_id": "CL-Audit-UC-V1",
+                "created_by": "PA-JR-UC-SS",
+                "change_type": "original",
+                "effective_date": "2025-03-01",
+                "clause_text": "Paragraph 2.31 Audit",
+                "references": ["523670.pdf"]
+              }
+            ],
+            "current_version_id": "CL-Audit-UC-V1"
+          },
+          {
+            "clause_id": "CL-ForcedLabor-UC",
+            "title": "Forced Labor Certification",
+            "versions": [
+              {
+                "version_id": "CL-ForcedLabor-UC-V1",
+                "created_by": "PA-JR-UC-SS",
+                "change_type": "original",
+                "effective_date": "2025-03-01",
+                "clause_text": "(Synthetic demo) Certification regarding forced labor is required."
+               
+              }
+            ],
+            "current_version_id": "CL-ForcedLabor-UC-V1"
+          },
+          {
+            "clause_id": "CL-Dispute-UC",
+            "title": "Dispute Resolution",
+            "versions": [
+              {
+                "version_id": "CL-Dispute-UC-V1",
+                "created_by": "PA-JR-UC-SS",
+                "change_type": "original",
+                "effective_date": "2025-03-01",
+                "clause_text": "Disputes shall be resolved by arbitration."
+                
+              }
+            ],
+            "current_version_id": "CL-Dispute-UC-V1"
+          }
+        ],
+        "amendments": []
+      },
+      {
+        "agreement_id": "PA-JR-BPT-SS",
+        "title": "JR Product Agreement - Baptist South Florida (Single Site)",
+        "type": "Product Agreement",
+        "container_id": "JR-BPT-SS-001",
+        "ucn_id": "UCN-3000",
+        "template_relationships": ["TPL-JR-001"],
+        "metadata": {
+          "start_date": "2025-02-01",
+          "end_date": "2026-01-30",
+          "effective_date": "2025-02-01",
+          "site_type": "Single Site",
+          "product_lines": ["Joint Reconstruction"]
+        },
+        "clauses": [
+          {
+            "clause_id": "CL-Audit-BPT",
+            "title": "Audit",
+            "versions": [
+              {
+                "version_id": "CL-Audit-BPT-V1",
+                "created_by": "PA-JR-BPT-SS",
+                "change_type": "original",
+                "effective_date": "2025-02-01",
+                "clause_text": "Paragraph 2.31 Audit",
+                "references": ["523670.pdf"]
+              }
+            ],
+            "current_version_id": "CL-Audit-BPT-V1"
+          },
+          {
+            "clause_id": "CL-Dispute-BPT",
+            "title": "Dispute Resolution",
+            "versions": [
+              {
+                "version_id": "CL-Dispute-BPT-V1",
+                "created_by": "PA-JR-BPT-SS",
+                "change_type": "original",
+                "effective_date": "2025-02-01",
+                "clause_text": "Disputes shall be resolved in state courts."
+               
+              }
+            ],
+            "current_version_id": "CL-Dispute-BPT-V1"
+          }
+        ],
+        "amendments": []
+      },
+
+      
+      {
+        "agreement_id": "PA-NeuWave-2023-BNR",
+        "title": "NeuWave Product Agreement (2023)",
+        "type": "Product Agreement",
+        "container_id": "NW-BNR-2023-001",
+        "ucn_id": "UCN-1000",
+        "metadata": {
+          "start_date": "2023-01-01",
+          "end_date": "2026-01-01",
+          "effective_date": "2023-01-01",
+          "product_lines": ["NeuWave"]
+        },
+        "clauses": [
+          {
+            "clause_id": "CL-NewTech-NW-2023",
+            "title": "New Technology",
+            "versions": [
+              {
+                "version_id": "CL-NewTech-NW-2023-V1",
+                "created_by": "PA-NeuWave-2023-BNR",
+                "change_type": "original",
+                "effective_date": "2023-01-01",
+                "clause_text": "Paragraph 1.121 NeuWave contract language…",
+                "references": ["523679.pdf", "523670.pdf", "523671.pdf"]
+              }
+            ],
+            "current_version_id": "CL-NewTech-NW-2023-V1"
+          }
+        ],
+        "amendments": []
+      }
+    ],
+    "independent_agreements": [
+      {
+        "agreement_id": "IA-25410",
+        "container_id": "000011605~00025410",
+        "ucn_id": "UCN-1002",
+        "type": "Independent Agreement",
+        "title": "Consignment Agreement for Banner Clinic East",
+        "introduction_text": "This independent agreement covers consignment inventory responsibilities.",
+        "metadata": {
+          "start_date": "2019-01-15",
+          "end_date": "2022-01-14",
+          "effective_date": "2019-01-15"
+        },
+        "clauses": [
+          {
+            "clause_id": "CL-Risk-25410",
+            "title": "Risk of Loss",
+            "versions": [
+              {
+                "version_id": "CL-Risk-25410-V1",
+                "created_by": "IA-25410",
+                "change_type": "original",
+                "effective_date": "2019-01-15",
+                "clause_text": "Banner Clinic East is responsible for risk of loss of consigned goods."
+              }
+            ],
+            "current_version_id": "CL-Risk-25410-V1"
+          },
+          {
+            "clause_id": "CL-Inventory-25410",
+            "title": "Inventory Reconciliation",
+            "versions": [
+              {
+                "version_id": "CL-Inventory-25410-V1",
+                "created_by": "AM-25410-002",
+                "effective_date": "2020-06-01",
+                "change_type": "add",
+                "clause_text": "(Text not provided) Reconciliation obligations added by amendment AM-25410-002."
+              }
+            ],
+            "current_version_id": "CL-Inventory-25410-V1"
+          }
+        ],
+        "amendments": [
+          {
+            "amendment_id": "AM-25410-002",
+            "effective_date": "2020-06-01",
+            "introduction_text": "This amendment adds reconciliation obligations.",
+            "changes": [
+              {
+                "clause_id": "CL-Inventory-25410",
+                "change_type": "add",
+                "new_version": "CL-Inventory-25410-V1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

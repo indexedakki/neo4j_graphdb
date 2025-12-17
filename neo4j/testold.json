@@ -1,0 +1,302 @@
+{
+  "customer": {
+    "ucn_id": "UCN-1000",
+    "name": "Banner Health",
+    "type": "Parent",
+
+    "children": [
+      {
+        "ucn_id": "UCN-1001",
+        "name": "Banner University Hospital",
+        "type": "Ship-To"
+      },
+      {
+        "ucn_id": "UCN-1002",
+        "name": "Banner Clinic East",
+        "type": "Individual"
+      }
+    ]
+  },
+
+  "agreements": {
+    "master_agreements": [
+      {
+        "agreement_id": "MA-1001",
+        "container_id": "000016300~00005019",
+        "ucn_id": "UCN-1000",                       
+
+        "title": "Master Agreement between J&J and Banner (2007)",
+        "type": "Master Agreement",
+
+        "introduction_text": "This Master Agreement establishes commercial terms between J&J and Banner Health, effective January 1, 2007.",
+
+        "metadata": {
+          "start_date": "2007-01-01",
+          "end_date": "2010-03-31",
+          "effective_date": "2007-01-01",
+          "business_unit": "Ethicon",
+          "product_lines": ["Suture", "Endo", "Trocar"]
+        },
+
+        "clauses": [
+          {
+            "clause_id": "CL-Pricing-001",
+            "title": "Pricing",
+            "versions": [
+              {
+                "version_id": "CL-Pricing-001-V1",
+                "created_by": "MA-1001",
+                "change_type": "original",
+                "clause_text": "The pricing terms for the covered products shall remain fixed for the contract period."
+              },
+              {
+                "version_id": "CL-Pricing-001-V2",
+                "created_by": "AM-2001",
+                "effective_date": "11-17-2025",
+                "change_type": "replace",
+                "clause_text": "Pricing terms have been updated to reflect revised discount tiers."
+              }
+            ],
+            "current_version_id": "CL-Pricing-001-V2"
+          },
+          {
+            "clause_id": "CL-Term-001",
+            "title": "Term",
+            "versions": [
+              {
+                "version_id": "CL-Term-001-V1",
+                "created_by": "MA-1001",
+                "change_type": "original",
+                "clause_text": "The Agreement shall remain effective until March 31, 2010 unless terminated earlier."
+              },
+              {
+                "version_id": "CL-Term-001-V2",
+                "created_by": "AM-2002",
+                "effective_date": "11-17-2025",
+                "change_type": "amend",
+                "clause_text": "The Agreement term is extended to June 30, 2010."
+              }
+            ],
+            "current_version_id": "CL-Term-001-V2"
+          }
+        ],
+
+        "amendments": [
+          {
+            "amendment_id": "AM-2001",
+            "parent_id": "MA-1001",
+            "container_id": "000016300~00005019",
+            "effective_date": "2009-06-01",
+            "introduction_text": "This amendment updates the pricing clause for revised discount tiers.",
+            "changes": [
+              {
+                "clause_id": "CL-Pricing-001",
+                "change_type": "replace",
+                "old_version": "CL-Pricing-001-V1",
+                "new_version": "CL-Pricing-001-V2"
+              }
+            ]
+          },
+          {
+            "amendment_id": "AM-2002",
+            "parent_id": "MA-1001",
+            "effective_date": "2009-07-01",
+            "introduction_text": "This amendment extends the term of the agreement.",
+            "changes": [
+              {
+                "clause_id": "CL-Term-001",
+                "change_type": "amend",
+                "old_version": "CL-Term-001-V1",
+                "new_version": "CL-Term-001-V2"
+              }
+            ]
+          }
+        ],
+
+        "product_agreements": ["PA-5001", "PA-7001"]
+      },
+
+      {
+        "agreement_id": "MA-2000",
+        "container_id": "001018471~00073573",
+        "ucn_id": "UCN-1000",
+
+        "title": "Master Agreement with CSC Services (2010)",
+        "type": "Master Agreement",
+
+        "introduction_text": "This Master Agreement supersedes previous agreements and introduces CSC service provisions.",
+
+        "metadata": {
+          "start_date": "2010-04-01",
+          "end_date": "2013-04-01",
+          "effective_date": "2010-04-01",
+          "business_unit": "Ethicon",
+          "product_lines": ["Suture", "Endo"]
+        },
+
+        "clauses": [
+          {
+            "clause_id": "CL-Service-2000",
+            "title": "CSC Services",
+            "versions": [
+              {
+                "version_id": "CL-Service-2000-V1",
+                "created_by": "MA-2000",
+                "change_type": "original",
+                "clause_text": "CSC services shall be provided for all covered facilities."
+              }
+            ],
+            "current_version_id": "CL-Service-2000-V1"
+          }
+        ],
+
+        "product_agreements": ["PA-5001"]  
+      }
+    ],
+
+    "product_agreements": [
+      {
+        "agreement_id": "PA-5001",
+        "title": "NeuWave Product Agreement",
+        "type": "Product Agreement",
+        "container_id": "000016300~00005019",
+        "ucn_id": "UCN-1000",
+        "master_relationships": ["MA-1001", "MA-2000"],    
+
+        "introduction_text": "This Product Agreement covers NeuWave devices under the applicable master agreements.",
+
+        "metadata": {
+          "start_date": "2009-01-01",
+          "end_date": "2011-06-30",
+          "effective_date": "2009-01-01",
+          "product_lines": ["NeuWave"]
+        },
+ 
+        "clauses": [
+          {
+            "clause_id": "CL-ProdPricing-5001",
+            "title": "Product Pricing",
+            "versions": [
+              {
+                "version_id": "CL-ProdPricing-5001-V1",
+                "created_by": "PA-5001",
+                "change_type": "original",
+                "clause_text": "NeuWave product pricing shall follow the tiered structure."
+              },
+              {
+                "version_id": "CL-ProdPricing-5001-V2",
+                "created_by": "AM-5001-047",
+                "effective_date": "11-17-2025",
+                "change_type": "amend",
+                "clause_text": "NeuWave pricing is updated to include rebate tiers."
+              }
+            ],
+            "current_version_id": "CL-ProdPricing-5001-V2"
+          }
+        ],
+
+        "amendments": [
+          {
+            "amendment_id": "AM-5001-047",
+            "parent_id": "MA-2000",
+            "effective_date": "2009-08-01",
+            "changes": [
+              {
+                "clause_id": "CL-ProdPricing-5001",
+                "change_type": "amend",
+                "old_version": "CL-ProdPricing-5001-V1",
+                "new_version": "CL-ProdPricing-5001-V2"
+              }
+            ]
+          }
+        ]
+      },
+
+      {
+        "agreement_id": "PA-7001",
+        "title": "Energy Devices Product Agreement",
+        "type": "Product Agreement",
+        "container_id": "001018471~00073573",
+        "ucn_id": "UCN-1001",   
+        "master_relationships": ["MA-2000"],
+        "introduction_text": "This Product Agreement covers energy devices for Banner University Hospital.",
+
+        "metadata": {
+          "start_date": "2011-05-01",
+          "end_date": "2014-05-01",
+          "effective_date": "2011-05-01",
+          "product_lines": ["Energy"]
+        },
+
+
+        "clauses": [
+          {
+            "clause_id": "CL-Energy-7001",
+            "title": "Energy Device Pricing",
+            "versions": [
+              {
+                "version_id": "CL-Energy-7001-V1",
+                "created_by": "PA-7001",
+                "change_type": "original",
+                "clause_text": "Energy device pricing shall follow standard CSC pricing."
+              }
+            ],
+            "current_version_id": "CL-Energy-7001-V1"
+          }
+        ],
+
+        "amendments": []
+      }
+    ],
+
+    "independent_agreements": [
+      {
+        "agreement_id": "IA-25410",
+        "container_id": "000011605~00025410",
+        "ucn_id": "UCN-1002",
+        "type": "Independent Agreement",
+
+        "title": "Consignment Agreement for Banner Clinic East",
+
+        "introduction_text": "This independent agreement covers consignment inventory responsibilities.",
+
+        "metadata": {
+          "start_date": "2019-01-15",
+          "end_date": "2022-01-14",
+          "effective_date": "2019-01-15"
+        },
+
+        "clauses": [
+          {
+            "clause_id": "CL-Risk-25410",
+            "title": "Risk of Loss",
+            "versions": [
+              {
+                "version_id": "CL-Risk-25410-V1",
+                "created_by": "IA-25410",
+                "change_type": "original",
+                "clause_text": "Banner Clinic East is responsible for risk of loss of consigned goods."
+              }
+            ],
+            "current_version_id": "CL-Risk-25410-V1"
+          }
+        ],
+
+        "amendments": [
+          {
+            "amendment_id": "AM-25410-002",
+            "effective_date": "2020-06-01",
+            "introduction_text": "This amendment adds reconciliation obligations.",
+            "changes": [
+              {
+                "clause_id": "CL-Inventory-25410",
+                "change_type": "add",
+                "new_version": "CL-Inventory-25410-V1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

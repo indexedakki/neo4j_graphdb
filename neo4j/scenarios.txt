@@ -1,0 +1,61 @@
+Scenario 1 (Termination comparison):
+Prompt example:
+Compare the termination clauses in the DePuy Joint Reconstruction template with those in the Banner Health agreements.
+Outputs:
+
+A table (template 90 days vs contract 120 days, with “Termination timeline extended” if found).
+A graph PNG showing the JR Template, each PA (Banner/UC/Baptist), and their Termination clauses/versions—saved in graphs/.
+
+
+
+Scenario 2a (New Technology in Banner NeuWave 2023):
+Prompt example:
+For Banner Health, identify any new technology language in the 2023 NeuWave PA.
+Outputs:
+
+A table with the clause text (Paragraph 1.121…)
+A graph PNG connecting the PA → Clause → Version.
+
+
+
+Scenario 2b (Forced Labor certifications in UC):
+Prompt example:
+Are there forced labor certifications in the University of California agreement?
+Outputs:
+
+A table with clause text (placeholder if you haven’t provided real text yet).
+A graph PNG connecting UC agreements → Forced Labor clauses.
+
+
+
+Scenario 3 (Audit rights):
+Prompt example:
+Does Banner Health have audit rights? or Does University of California have audit rights of J&J?
+Outputs:
+
+A table listing agreements with Audit clauses.
+A graph PNG connecting agreements → Audit clause → current version.
+
+
+
+Scenario 4 (Expiring in 30 days & extended via amendment):
+Prompt example:
+Which agreements will expire within the next 30 days, and which were extended via amendment for Banner Health?
+Outputs:
+
+A table of expiring agreements (based on 2025-12-12 reference date).
+A table of agreements extended via amendment (term clause changes).
+A bar chart PNG for expiring agreements.
+A graph PNG linking agreements → amendments (term changes).
+
+
+
+Scenario 5 (Price increase, rejected products, dispute resolution):
+Prompt example:
+For all agreements, where do I have a price increase language? Which agreements have dispute resolution by arbitration vs federal courts vs state courts?
+Outputs:
+
+A table for price increase clauses.
+A table for rejected products beyond return policy.
+A graph PNG combining agreements → those clauses.
+A bar chart PNG breaking down dispute resolution types.
